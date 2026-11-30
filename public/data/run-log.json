@@ -1,7 +1,147 @@
 {
-  "lastRunAt": "2026-11-26T08:27:07.241Z",
-  "lastSuccessAt": "2026-11-26T08:27:07.241Z",
+  "lastRunAt": "2026-11-29T20:37:12.016Z",
+  "lastSuccessAt": "2026-11-29T20:37:12.016Z",
   "runs": [
+    {
+      "startedAt": "2026-11-29T20:37:11.706Z",
+      "finishedAt": "2026-11-29T20:37:12.016Z",
+      "ok": true,
+      "found": 170,
+      "added": 0,
+      "updated": 170,
+      "duplicates": 170,
+      "analyzed": 170,
+      "priceChanges": [],
+      "sources": [
+        {
+          "source": "manual",
+          "ok": true,
+          "skipped": false,
+          "found": 170,
+          "durationMs": 35
+        }
+      ]
+    },
+    {
+      "startedAt": "2026-11-29T07:34:56.128Z",
+      "finishedAt": "2026-11-29T07:34:56.400Z",
+      "ok": true,
+      "found": 170,
+      "added": 0,
+      "updated": 170,
+      "duplicates": 170,
+      "analyzed": 170,
+      "priceChanges": [],
+      "sources": [
+        {
+          "source": "manual",
+          "ok": true,
+          "skipped": false,
+          "found": 170,
+          "durationMs": 25
+        }
+      ]
+    },
+    {
+      "startedAt": "2026-11-28T20:11:20.932Z",
+      "finishedAt": "2026-11-28T20:11:21.220Z",
+      "ok": true,
+      "found": 170,
+      "added": 0,
+      "updated": 170,
+      "duplicates": 170,
+      "analyzed": 170,
+      "priceChanges": [],
+      "sources": [
+        {
+          "source": "manual",
+          "ok": true,
+          "skipped": false,
+          "found": 170,
+          "durationMs": 38
+        }
+      ]
+    },
+    {
+      "startedAt": "2026-11-28T07:56:00.754Z",
+      "finishedAt": "2026-11-28T07:56:00.972Z",
+      "ok": true,
+      "found": 170,
+      "added": 0,
+      "updated": 170,
+      "duplicates": 170,
+      "analyzed": 170,
+      "priceChanges": [],
+      "sources": [
+        {
+          "source": "manual",
+          "ok": true,
+          "skipped": false,
+          "found": 170,
+          "durationMs": 20
+        }
+      ]
+    },
+    {
+      "startedAt": "2026-11-27T21:22:45.888Z",
+      "finishedAt": "2026-11-27T21:22:46.164Z",
+      "ok": true,
+      "found": 170,
+      "added": 0,
+      "updated": 170,
+      "duplicates": 170,
+      "analyzed": 170,
+      "priceChanges": [],
+      "sources": [
+        {
+          "source": "manual",
+          "ok": true,
+          "skipped": false,
+          "found": 170,
+          "durationMs": 24
+        }
+      ]
+    },
+    {
+      "startedAt": "2026-11-27T08:41:38.783Z",
+      "finishedAt": "2026-11-27T08:41:39.022Z",
+      "ok": true,
+      "found": 170,
+      "added": 0,
+      "updated": 170,
+      "duplicates": 170,
+      "analyzed": 170,
+      "priceChanges": [],
+      "sources": [
+        {
+          "source": "manual",
+          "ok": true,
+          "skipped": false,
+          "found": 170,
+          "durationMs": 24
+        }
+      ]
+    },
+    {
+      "startedAt": "2026-11-26T21:38:22.998Z",
+      "finishedAt": "2026-11-26T21:38:23.298Z",
+      "ok": true,
+      "found": 170,
+      "added": 0,
+      "updated": 170,
+      "duplicates": 170,
+      "analyzed": 170,
+      "priceChanges": [],
+      "sources": [
+        {
+          "source": "manual",
+          "ok": true,
+          "skipped": false,
+          "found": 170,
+          "durationMs": 37
+        }
+      ]
+    },
     {
       "startedAt": "2026-11-26T08:27:07.039Z",
       "finishedAt": "2026-11-26T08:27:07.241Z",
@@ -1155,157 +1295,6 @@
           "skipped": false,
           "found": 97,
           "durationMs": 12
-        }
-      ]
-    },
-    {
-      "startedAt": "2026-11-07T12:32:35.936Z",
-      "finishedAt": "2026-11-07T12:32:36.160Z",
-      "ok": true,
-      "found": 102,
-      "added": 15,
-      "updated": 87,
-      "duplicates": 88,
-      "analyzed": 101,
-      "priceChanges": [
-        {
-          "id": "kleinanzeigen:3559288592",
-          "from": 335,
-          "to": 325
-        },
-        {
-          "id": "olx:1cQbNI",
-          "from": 250,
-          "to": 220
-        }
-      ],
-      "sources": [
-        {
-          "source": "manual",
-          "ok": true,
-          "skipped": false,
-          "found": 102,
-          "durationMs": 28
-        }
-      ]
-    },
-    {
-      "startedAt": "2026-11-07T06:04:34.548Z",
-      "finishedAt": "2026-11-07T06:04:34.724Z",
-      "ok": true,
-      "found": 89,
-      "added": 0,
-      "updated": 89,
-      "duplicates": 89,
-      "analyzed": 88,
-      "priceChanges": [],
-      "sources": [
-        {
-          "source": "manual",
-          "ok": true,
-          "skipped": false,
-          "found": 89,
-          "durationMs": 18
-        }
-      ]
-    },
-    {
-      "startedAt": "2026-11-06T19:27:50.750Z",
-      "finishedAt": "2026-11-06T19:27:50.920Z",
-      "ok": true,
-      "found": 89,
-      "added": 0,
-      "updated": 89,
-      "duplicates": 89,
-      "analyzed": 88,
-      "priceChanges": [],
-      "sources": [
-        {
-          "source": "manual",
-          "ok": true,
-          "skipped": false,
-          "found": 89,
-          "durationMs": 20
-        }
-      ]
-    },
-    {
-      "startedAt": "2026-11-06T06:53:46.347Z",
-      "finishedAt": "2026-11-06T06:53:46.521Z",
-      "ok": true,
-      "found": 89,
-      "added": 0,
-      "updated": 89,
-      "duplicates": 89,
-      "analyzed": 88,
-      "priceChanges": [],
-      "sources": [
-        {
-          "source": "manual",
-          "ok": true,
-          "skipped": false,
-          "found": 89,
-          "durationMs": 17
-        }
-      ]
-    },
-    {
-      "startedAt": "2026-11-05T20:00:13.443Z",
-      "finishedAt": "2026-11-05T20:00:13.618Z",
-      "ok": true,
-      "found": 89,
-      "added": 0,
-      "updated": 89,
-      "duplicates": 89,
-      "analyzed": 88,
-      "priceChanges": [],
-      "sources": [
-        {
-          "source": "manual",
-          "ok": true,
-          "skipped": false,
-          "found": 89,
-          "durationMs": 20
-        }
-      ]
-    },
-    {
-      "startedAt": "2026-11-05T06:54:21.893Z",
-      "finishedAt": "2026-11-05T06:54:22.069Z",
-      "ok": true,
-      "found": 89,
-      "added": 0,
-      "updated": 89,
-      "duplicates": 89,
-      "analyzed": 88,
-      "priceChanges": [],
-      "sources": [
-        {
-          "source": "manual",
-          "ok": true,
-          "skipped": false,
-          "found": 89,
-          "durationMs": 21
-        }
-      ]
-    },
-    {
-      "startedAt": "2026-11-04T19:49:17.344Z",
-      "finishedAt": "2026-11-04T19:49:17.466Z",
-      "ok": true,
-      "found": 89,
-      "added": 0,
-      "updated": 89,
-      "duplicates": 89,
-      "analyzed": 88,
-      "priceChanges": [],
-      "sources": [
-        {
-          "source": "manual",
-          "ok": true,
-          "skipped": false,
-          "found": 89,
-          "durationMs": 13
         }
       ]
     }
