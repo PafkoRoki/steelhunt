@@ -18,7 +18,8 @@ export interface FrameEntry {
   poster: string;
   fileSizeMb: number;
   triangles: number;
-  source: string;
+  /** External source of the spec; omitted when the model comes from the owner's own bike (scan / photos). */
+  source?: string;
   summary: string;
   pageTitle: string;
   pageSubtitle: string;
@@ -69,9 +70,13 @@ export default function FramesPage() {
                 <Link to={`/frames/${f.id}`} className="btn-primary !py-1.5 text-sm">
                   <Box size={15} /> Otwórz model 3D
                 </Link>
-                <a href={f.source} target="_blank" rel="noreferrer" className="tap inline-flex items-center gap-1 text-xs text-ink-400 hover:text-ink-100">
-                  Źródło <ExternalLink size={12} />
-                </a>
+                {f.source ? (
+                  <a href={f.source} target="_blank" rel="noreferrer" className="tap inline-flex items-center gap-1 text-xs text-ink-400 hover:text-ink-100">
+                    Źródło <ExternalLink size={12} />
+                  </a>
+                ) : (
+                  <span className="text-xs text-ink-500">Źródło: {f.sourceLabel}</span>
+                )}
                 <span className="ml-auto text-xs text-ink-500">
                   {f.variants && f.variants.length > 1 && `${f.variants.length} malowania · `}
                   {f.fileSizeMb} MB · ~{Math.round(f.triangles / 1000)} tys. trójkątów

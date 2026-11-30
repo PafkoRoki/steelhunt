@@ -127,9 +127,13 @@ export default function FrameModelPage() {
           ))}
         </ul>
         <p className="mt-3 text-xs text-ink-500">{frame.footnote}</p>
-        <a href={frame.source} target="_blank" rel="noreferrer" className="tap mt-2 inline-flex items-center gap-1.5 text-sm text-moss-300 hover:underline">
-          {frame.sourceLabel} <ExternalLink size={13} />
-        </a>
+        {frame.source ? (
+          <a href={frame.source} target="_blank" rel="noreferrer" className="tap mt-2 inline-flex items-center gap-1.5 text-sm text-moss-300 hover:underline">
+            {frame.sourceLabel} <ExternalLink size={13} />
+          </a>
+        ) : (
+          <p className="mt-2 text-sm text-ink-400">Źródło: {frame.sourceLabel}</p>
+        )}
       </section>
     </>
   );

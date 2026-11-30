@@ -23,41 +23,113 @@
       {
         "title": "Z katalogu Specialized 1990",
         "rows": [
-          ["Rury", "DirectDrive / Tange Prestige, cieniowane Cr-Mo"],
-          ["Rura górna", "Ø 31,8 mm"],
-          ["Tylne widełki dolne", "DirectDrive, owalne, stożkowe"],
-          ["Tylne widełki górne", "podwójnie stożkowe"],
-          ["Haki", "kute"],
-          ["Obejma sztycy", "odlew (investment casting)"],
-          ["Wzmocnienie rury podsiodłowej", "STR"],
-          ["Mufa suportu", "73 mm"],
-          ["Długość tylnych widełek", "429 mm"],
-          ["Kąt rury podsiodłowej", "73°"],
-          ["Kąt główki", "71°"],
-          ["Wysokość suportu", "294 mm"],
-          ["Wyprzedzenie widelca", "42 mm"],
-          ["Lakier", "biały"]
+          [
+            "Rury",
+            "DirectDrive / Tange Prestige, cieniowane Cr-Mo"
+          ],
+          [
+            "Rura górna",
+            "Ø 31,8 mm"
+          ],
+          [
+            "Tylne widełki dolne",
+            "DirectDrive, owalne, stożkowe"
+          ],
+          [
+            "Tylne widełki górne",
+            "podwójnie stożkowe"
+          ],
+          [
+            "Haki",
+            "kute"
+          ],
+          [
+            "Obejma sztycy",
+            "odlew (investment casting)"
+          ],
+          [
+            "Wzmocnienie rury podsiodłowej",
+            "STR"
+          ],
+          [
+            "Mufa suportu",
+            "73 mm"
+          ],
+          [
+            "Długość tylnych widełek",
+            "429 mm"
+          ],
+          [
+            "Kąt rury podsiodłowej",
+            "73°"
+          ],
+          [
+            "Kąt główki",
+            "71°"
+          ],
+          [
+            "Wysokość suportu",
+            "294 mm"
+          ],
+          [
+            "Wyprzedzenie widelca",
+            "42 mm"
+          ],
+          [
+            "Lakier",
+            "biały"
+          ]
         ]
       },
       {
         "title": "Zmierzone na zdjęciu z katalogu",
         "rows": [
-          ["Rozmiar", "18\" (rura podsiodłowa 457 mm do góry obejmy)"],
-          ["Główka", "100 mm"],
-          ["Front center", "620 mm"],
-          ["Rura górna", "opada ok. 6° ku tyłowi"]
+          [
+            "Rozmiar",
+            "18\" (rura podsiodłowa 457 mm do góry obejmy)"
+          ],
+          [
+            "Główka",
+            "100 mm"
+          ],
+          [
+            "Front center",
+            "620 mm"
+          ],
+          [
+            "Rura górna",
+            "opada ok. 6° ku tyłowi"
+          ]
         ],
         "note": "Skala z opony 26 × 1,95 (≈ 1,44 mm/px); dokładność ok. ±1 cm."
       },
       {
         "title": "Szacowane (nie ma w katalogu)",
         "rows": [
-          ["Rura dolna", "Ø 31,8 mm"],
-          ["Rura podsiodłowa", "Ø 28,6 mm"],
-          ["Główka", "Ø 35 mm"],
-          ["Mufa suportu", "Ø 38 mm"],
-          ["Rozstaw haków", "130 mm"],
-          ["Przekroje widełek, położenie lutowanych uchwytów", "typowe dla epoki"]
+          [
+            "Rura dolna",
+            "Ø 31,8 mm"
+          ],
+          [
+            "Rura podsiodłowa",
+            "Ø 28,6 mm"
+          ],
+          [
+            "Główka",
+            "Ø 35 mm"
+          ],
+          [
+            "Mufa suportu",
+            "Ø 38 mm"
+          ],
+          [
+            "Rozstaw haków",
+            "130 mm"
+          ],
+          [
+            "Przekroje widełek, położenie lutowanych uchwytów",
+            "typowe dla epoki"
+          ]
         ],
         "note": "Typowe wymiary z epoki — do poprawienia po zmierzeniu prawdziwej ramy (parametry na początku skryptu)."
       }
@@ -117,40 +189,109 @@
       {
         "title": "Z katalogów Ritchey 1990 / 1992",
         "rows": [
-          ["Rozmiar", "18\" (457 mm, środek suportu – góra rury)"],
-          ["Kąt główki", "71°"],
-          ["Kąt rury podsiodłowej", "74°"],
-          ["Rura górna (efektywna)", "22\" (559 mm)"],
-          ["Długość tylnych widełek", "16,8\" (427 mm)"],
-          ["Rozstaw osi", "41,3\" (1049 mm)"],
-          ["Wyprzedzenie widelca", "1,8\" (46 mm)"],
-          ["Wysokość suportu", "11,3\" (287 mm)"]
+          [
+            "Rozmiar",
+            "18\" (457 mm, środek suportu – góra rury)"
+          ],
+          [
+            "Kąt główki",
+            "71°"
+          ],
+          [
+            "Kąt rury podsiodłowej",
+            "74°"
+          ],
+          [
+            "Rura górna (efektywna)",
+            "22\" (559 mm)"
+          ],
+          [
+            "Długość tylnych widełek",
+            "16,8\" (427 mm)"
+          ],
+          [
+            "Rozstaw osi",
+            "41,3\" (1049 mm)"
+          ],
+          [
+            "Wyprzedzenie widelca",
+            "1,8\" (46 mm)"
+          ],
+          [
+            "Wysokość suportu",
+            "11,3\" (287 mm)"
+          ]
         ]
       },
       {
         "title": "Wyliczone z modelu",
         "rows": [
-          ["Obniżenie suportu", "44 mm"],
-          ["Front center", "626 mm"],
-          ["Stack / reach", "504 / 418 mm"],
-          ["Rura górna efektywna", "563 mm (katalog: 559 mm)"],
-          ["Spadek rury górnej", "7,3°"],
-          ["Rura dolna (oś–oś)", "618 mm"]
+          [
+            "Obniżenie suportu",
+            "44 mm"
+          ],
+          [
+            "Front center",
+            "626 mm"
+          ],
+          [
+            "Stack / reach",
+            "504 / 418 mm"
+          ],
+          [
+            "Rura górna efektywna",
+            "563 mm (katalog: 559 mm)"
+          ],
+          [
+            "Spadek rury górnej",
+            "7,3°"
+          ],
+          [
+            "Rura dolna (oś–oś)",
+            "618 mm"
+          ]
         ],
         "note": "Kontrola: rura górna w modelu wychodzi o 4,6 mm dłuższa niż w katalogu."
       },
       {
         "title": "Szacowane (nie ma w katalogu)",
         "rows": [
-          ["Opona", "26 × 2,1 (promień 331 mm)"],
-          ["Widelec oś–korona", "390 mm"],
-          ["Główka", "100 mm, Ø 31,8 mm"],
-          ["Rury górna / dolna / podsiodłowa", "Ø 28,6 / 31,8 / 28,6 mm"],
-          ["Rura sterowa", "1\" (25,4 mm)"],
-          ["Mufa suportu", "68 mm, Ø 39 mm"],
-          ["Rozstaw haków tył / przód", "130 / 100 mm"],
-          ["Piwoty cantilever", "253 mm od osi koła"],
-          ["Kształt korony i goleni", "ze zdjęć P-23"]
+          [
+            "Opona",
+            "26 × 2,1 (promień 331 mm)"
+          ],
+          [
+            "Widelec oś–korona",
+            "390 mm"
+          ],
+          [
+            "Główka",
+            "100 mm, Ø 31,8 mm"
+          ],
+          [
+            "Rury górna / dolna / podsiodłowa",
+            "Ø 28,6 / 31,8 / 28,6 mm"
+          ],
+          [
+            "Rura sterowa",
+            "1\" (25,4 mm)"
+          ],
+          [
+            "Mufa suportu",
+            "68 mm, Ø 39 mm"
+          ],
+          [
+            "Rozstaw haków tył / przód",
+            "130 / 100 mm"
+          ],
+          [
+            "Piwoty cantilever",
+            "253 mm od osi koła"
+          ],
+          [
+            "Kształt korony i goleni",
+            "ze zdjęć P-23"
+          ]
         ],
         "note": "Typowe wymiary z epoki — do poprawienia po zmierzeniu prawdziwej ramy (parametry na początku skryptu)."
       }
@@ -167,5 +308,219 @@
       "malowanie Team jako płynne przejścia kolorów (wg zdjęć P-23 i katalogu 1990)"
     ],
     "footnote": "Spoin nie modelowano — połączenia rur są gładkie. Skrypt: design/3d/ritchey_p23.py (malowanie: zmienna P23_PAINT = red / team) — każdy wymiar to parametr oznaczony [KATALOG] albo [ZALOZENIE]."
+  },
+  {
+    "id": "trek-830-1996",
+    "manufacturerId": "trek",
+    "modelId": "trek-830",
+    "title": "Trek 830 Mountain Track",
+    "year": 1996,
+    "size": "21\"",
+    "tubing": "Trek Cro-Moly (rury główne)",
+    "construction": "spawana TIG",
+    "color": "Dry Silver",
+    "glb": "models/trek-830-1996.glb",
+    "poster": "models/trek-830-1996-poster.jpg",
+    "fileSizeMb": 1.1,
+    "triangles": 140848,
+    "summary": "Geometria zmierzona w skanie 3D (Gaussian splat) prawdziwego egzemplarza, naklejki odtworzone ze zdjęć: TREK na rurze dolnej, MT. TRACK XC na górnej, 830 na podsiodłowej, MAINFRAME CRO MOLY przy suporcie.",
+    "pageTitle": "Trek 830 Mountain Track 1996 — rama 3D",
+    "pageSubtitle": "Trek 830 z 1996 r., rozmiar 21\", z widelcem Cro-Moly. Model zbudowany parametrycznie w Blenderze; wymiary zmierzone w skanie 3D egzemplarza, wygląd naklejek ze zdjęć.",
+    "alt": "Model 3D ramy Trek 830 Mountain Track 1996, szampańskie srebro",
+    "sourceLabel": "Skan 3D i zdjęcia egzemplarza właściciela strony; roczniki 830 w bazie rowerów",
+    "tables": [
+      {
+        "title": "Zmierzone w skanie 3D",
+        "rows": [
+          [
+            "Rura podsiodłowa",
+            "535 mm (21\", środek–góra)"
+          ],
+          [
+            "Kąt główki",
+            "70,5°"
+          ],
+          [
+            "Kąt rury podsiodłowej",
+            "73,4°"
+          ],
+          [
+            "Długość tylnych widełek",
+            "441 mm"
+          ],
+          [
+            "Rozstaw osi",
+            "1071 mm"
+          ],
+          [
+            "Główka ramy",
+            "138 mm"
+          ],
+          [
+            "Obniżenie suportu",
+            "62 mm"
+          ],
+          [
+            "Rura górna",
+            "wznosi się do główki o ok. 3,4°"
+          ],
+          [
+            "Wyprzedzenie widelca",
+            "ok. 22 mm (±10 — koniec widelca w trawie)"
+          ]
+        ]
+      },
+      {
+        "title": "Wyliczone z modelu",
+        "rows": [
+          [
+            "Efektywna rura górna",
+            "604 mm"
+          ],
+          [
+            "Stack / reach",
+            "536 / 443 mm"
+          ],
+          [
+            "Przód (suport–oś)",
+            "637 mm"
+          ]
+        ]
+      },
+      {
+        "title": "Przyjęte (typowe dla stalowych Treków)",
+        "rows": [
+          [
+            "Średnice rur",
+            "górna 28,6 · dolna 31,8 · podsiodłowa 28,6 mm"
+          ],
+          [
+            "Główka / sterownica",
+            "31,8 mm / 1\" (25,4)"
+          ],
+          [
+            "Mufa suportu",
+            "BSA 68 mm"
+          ],
+          [
+            "Rozstaw haków",
+            "tył 130 · przód 100 mm"
+          ]
+        ],
+        "note": "Naklejka mówi „MAINFRAME CRO MOLY” — Cr-Mo dotyczy rur głównych; widełki tylne mogą być ze zwykłej stali."
+      }
+    ],
+    "details": [
+      "rama spawana TIG z łagodnym przejściem spoin pod lakierem",
+      "sztywny widelec Cro-Moly z koroną i przednimi hakami, naklejki CRO MOLY na goleniach",
+      "haki tylne z hakiem przerzutki, mocowania bagażnika, po dwa mocowania koszyka na rurze dolnej i podsiodłowej",
+      "piwoty cantilever na widełkach i goleniach, mostki widełek górnych i dolnych",
+      "gwint mufy suportu, główka i stery 1\"",
+      "lakier Dry Silver (ciepłe, satynowe srebro) i naklejki „Dry Silver w/Black decals”: czarne litery z miedzianym obrysem, logotyp TREK z wzoru, pędzlowe „XC”"
+    ],
+    "footnote": "Skrypt modelu: build_trek.py (Blender), parametry oznaczone [SKAN] albo jako przyjęte. Kształt liter części naklejek jest przybliżony — w skanie były nieczytelne."
+  },
+  {
+    "id": "giant-terrago-1993",
+    "manufacturerId": "giant",
+    "modelId": "giant-terrago",
+    "title": "Giant Terrago",
+    "year": 1993,
+    "size": "20\"",
+    "tubing": "Giant Cr-Mo 4130 B.O.², cieniowane 0,9-0,6-0,9",
+    "construction": "spawana TIG",
+    "color": "czarna z fioletem",
+    "glb": "models/giant-terrago-1993.glb",
+    "poster": "models/giant-terrago-1993-poster.jpg",
+    "fileSizeMb": 1.3,
+    "triangles": 135618,
+    "summary": "Proporcje ze zdjęcia ramy i skanu 3D egzemplarza, naklejki ze zdjęć detali: GIANT na rurze dolnej i widełkach, TERRAGO na górnej, trójkąt CR-MO 4130 B.O.² na podsiodłowej, hologram na główce.",
+    "pageTitle": "Giant Terrago (ok. 1993) — rama 3D",
+    "pageSubtitle": "Giant Terrago z około 1993 r., rozmiar 20\", z widelcem. Model zbudowany parametrycznie w Blenderze; proporcje ze zdjęcia ramy i skanu 3D egzemplarza, kąty typowe dla Gianta z tamtych lat.",
+    "alt": "Model 3D ramy Giant Terrago, czarna w fioletowe pociągnięcia pędzla",
+    "sourceLabel": "Zdjęcia i skan 3D egzemplarza właściciela strony",
+    "tables": [
+      {
+        "title": "Z naklejki na rurze podsiodłowej",
+        "rows": [
+          [
+            "Rury",
+            "Cr-Mo 4130 B.O.² — wszystkie rury i widełki"
+          ],
+          [
+            "Cieniowanie",
+            "0,9-0,6-0,9 mm (full butted)"
+          ],
+          [
+            "Profil",
+            "oversize i owalizowane, ciągnione na zimno"
+          ],
+          [
+            "Producent rur",
+            "Giant Mfg. Co. Ltd., Tajwan"
+          ]
+        ]
+      },
+      {
+        "title": "Zmierzone na zdjęciu, w skanie i na egzemplarzu",
+        "rows": [
+          [
+            "Rura podsiodłowa",
+            "ok. 508 mm (20\", środek–góra)"
+          ],
+          [
+            "Rura górna",
+            "ok. 550–563 mm, pozioma (skan)"
+          ],
+          [
+            "Główka ramy",
+            "100 mm (skan)"
+          ],
+          [
+            "Rura podsiodłowa / sztyca",
+            "Ø 31,8 mm / 30,0 mm (pomiar)"
+          ],
+          [
+            "Rura dolna",
+            "Ø 34,9 mm — wyraźnie grubsza (zdjęcie)"
+          ]
+        ]
+      },
+      {
+        "title": "Przyjęte (typowe dla Gianta z ok. 1993)",
+        "rows": [
+          [
+            "Kąt główki / podsiodłowej",
+            "70,5° / 73,5°"
+          ],
+          [
+            "Długość tylnych widełek",
+            "432 mm (zdjęcie: ok. 435)"
+          ],
+          [
+            "Rozstaw osi",
+            "1052 mm"
+          ],
+          [
+            "Wysokość suportu",
+            "300 mm"
+          ],
+          [
+            "Wyprzedzenie widelca",
+            "40 mm"
+          ]
+        ],
+        "note": "Rocznik ustalony w przybliżeniu; kątów nie dało się zmierzyć na zdjęciu ramy leżącej na podłodze."
+      }
+    ],
+    "details": [
+      "rama spawana TIG z łagodnym przejściem spoin pod lakierem",
+      "sztywny widelec unicrown z przednimi hakami, napis GIANT na goleniach",
+      "kołnierz rury podsiodłowej pod sztycę 30,0 mm",
+      "haki tylne z hakiem przerzutki, mocowania bagażnika, po dwa mocowania koszyka na rurze dolnej i podsiodłowej",
+      "piwoty cantilever na widełkach i goleniach, mostki widełek, gwint mufy suportu, główka i stery 1\"",
+      "lakier: czarny połysk z fioletowymi pociągnięciami pędzla (tekstura generowana), naklejki GIANT, TERRAGO, trójkąt CR-MO na podsiodłowej i holograficzny znaczek na główce"
+    ],
+    "footnote": "Skrypt modelu: build_terrago.py (Blender), parametry oznaczone [ZDJECIE], [SKAN 3D], [POMIAR] albo [EPOKA]. Wzór fioletowych pociągnięć jest generowany, a nie odwzorowany 1:1."
   }
 ]
