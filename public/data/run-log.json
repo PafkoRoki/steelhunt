@@ -1,7 +1,68 @@
 {
-  "lastRunAt": "2026-12-05T20:35:20.101Z",
-  "lastSuccessAt": "2026-12-05T20:35:20.101Z",
+  "lastRunAt": "2026-12-06T06:21:04.058Z",
+  "lastSuccessAt": "2026-12-06T06:21:04.058Z",
   "runs": [
+    {
+      "startedAt": "2026-12-06T06:21:03.771Z",
+      "finishedAt": "2026-12-06T06:21:04.058Z",
+      "ok": true,
+      "found": 165,
+      "added": 26,
+      "updated": 139,
+      "duplicates": 139,
+      "analyzed": 164,
+      "priceChanges": [
+        {
+          "id": "kleinanzeigen:3577480667",
+          "from": 99,
+          "to": 80
+        },
+        {
+          "id": "kleinanzeigen:3562366977",
+          "from": 75,
+          "to": 70
+        },
+        {
+          "id": "kleinanzeigen:3559288592",
+          "from": 325,
+          "to": 300
+        },
+        {
+          "id": "kleinanzeigen:3483838449",
+          "from": 150,
+          "to": 140
+        },
+        {
+          "id": "kleinanzeigen:3471363606",
+          "from": 469,
+          "to": 500
+        },
+        {
+          "id": "kleinanzeigen:3579220896",
+          "from": 60,
+          "to": 55
+        },
+        {
+          "id": "kleinanzeigen:3564389756",
+          "from": 130,
+          "to": 120
+        },
+        {
+          "id": "olx:19FYfE",
+          "from": 800,
+          "to": 700
+        }
+      ],
+      "sources": [
+        {
+          "source": "manual",
+          "ok": true,
+          "skipped": false,
+          "found": 165,
+          "durationMs": 25
+        }
+      ]
+    },
     {
       "startedAt": "2026-12-05T20:35:19.900Z",
       "finishedAt": "2026-12-05T20:35:20.101Z",
@@ -1269,26 +1330,6 @@
           "skipped": false,
           "found": 102,
           "durationMs": 19
-        }
-      ]
-    },
-    {
-      "startedAt": "2026-11-08T22:11:18.632Z",
-      "finishedAt": "2026-11-08T22:11:18.825Z",
-      "ok": true,
-      "found": 102,
-      "added": 0,
-      "updated": 102,
-      "duplicates": 102,
-      "analyzed": 101,
-      "priceChanges": [],
-      "sources": [
-        {
-          "source": "manual",
-          "ok": true,
-          "skipped": false,
-          "found": 102,
-          "durationMs": 20
         }
       ]
     }
