@@ -1,7 +1,27 @@
 {
-  "lastRunAt": "2026-12-10T22:54:56.332Z",
-  "lastSuccessAt": "2026-12-10T22:54:56.332Z",
+  "lastRunAt": "2026-12-11T15:14:56.006Z",
+  "lastSuccessAt": "2026-12-11T15:14:56.006Z",
   "runs": [
+    {
+      "startedAt": "2026-12-11T15:14:55.716Z",
+      "finishedAt": "2026-12-11T15:14:56.006Z",
+      "ok": true,
+      "found": 165,
+      "added": 0,
+      "updated": 165,
+      "duplicates": 165,
+      "analyzed": 164,
+      "priceChanges": [],
+      "sources": [
+        {
+          "source": "manual",
+          "ok": true,
+          "skipped": false,
+          "found": 165,
+          "durationMs": 28
+        }
+      ]
+    },
     {
       "startedAt": "2026-12-10T22:54:56.034Z",
       "finishedAt": "2026-12-10T22:54:56.332Z",
@@ -1278,47 +1298,6 @@
           "skipped": false,
           "found": 157,
           "durationMs": 24
-        }
-      ]
-    },
-    {
-      "startedAt": "2026-11-12T00:32:45.441Z",
-      "finishedAt": "2026-11-12T00:32:45.815Z",
-      "ok": true,
-      "found": 157,
-      "added": 57,
-      "updated": 100,
-      "duplicates": 100,
-      "analyzed": 156,
-      "priceChanges": [
-        {
-          "id": "kleinanzeigen:3568003214",
-          "from": 300,
-          "to": 280
-        },
-        {
-          "id": "kleinanzeigen:3565143213",
-          "from": 130,
-          "to": 90
-        },
-        {
-          "id": "kleinanzeigen:3559924337",
-          "from": 575,
-          "to": 480
-        },
-        {
-          "id": "kleinanzeigen:3555199643",
-          "from": 222,
-          "to": 195
-        }
-      ],
-      "sources": [
-        {
-          "source": "manual",
-          "ok": true,
-          "skipped": false,
-          "found": 157,
-          "durationMs": 27
         }
       ]
     }
