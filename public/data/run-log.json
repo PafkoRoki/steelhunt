@@ -1,7 +1,27 @@
 {
-  "lastRunAt": "2026-12-23T06:07:56.047Z",
-  "lastSuccessAt": "2026-12-23T06:07:56.047Z",
+  "lastRunAt": "2026-12-23T13:55:19.038Z",
+  "lastSuccessAt": "2026-12-23T13:55:19.038Z",
   "runs": [
+    {
+      "startedAt": "2026-12-23T13:55:18.845Z",
+      "finishedAt": "2026-12-23T13:55:19.038Z",
+      "ok": true,
+      "found": 165,
+      "added": 0,
+      "updated": 165,
+      "duplicates": 165,
+      "analyzed": 164,
+      "priceChanges": [],
+      "sources": [
+        {
+          "source": "manual",
+          "ok": true,
+          "skipped": false,
+          "found": 165,
+          "durationMs": 22
+        }
+      ]
+    },
     {
       "startedAt": "2026-12-23T06:07:55.833Z",
       "finishedAt": "2026-12-23T06:07:56.047Z",
@@ -1251,26 +1271,6 @@
           "skipped": false,
           "found": 170,
           "durationMs": 20
-        }
-      ]
-    },
-    {
-      "startedAt": "2026-11-22T06:56:27.689Z",
-      "finishedAt": "2026-11-22T06:56:27.902Z",
-      "ok": true,
-      "found": 159,
-      "added": 0,
-      "updated": 159,
-      "duplicates": 159,
-      "analyzed": 159,
-      "priceChanges": [],
-      "sources": [
-        {
-          "source": "manual",
-          "ok": true,
-          "skipped": false,
-          "found": 159,
-          "durationMs": 23
         }
       ]
     }
